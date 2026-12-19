@@ -6,11 +6,13 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
-[输入同行码](https://le3334515-tech.github.io/lingyu-bridge/?v=158#duo)　手机和电脑都能发码，不用同一个 Wi-Fi。双方打开双人灵语，一人把 10 位同行码给另一人，对方输码点「加入」。也可以扫码或粘贴链接。
+[自卷 · AI 深读](https://le3334515-tech.github.io/lingyu-bridge/?v=159#profile)　先在「观心」保存手记，或在「结灯」点「存入我的自卷」。选视角和记录，核对原话后点「开始分析」。默认在本机整理，只有本次勾选的原话和视角会在确认后发送至阿里云百炼 DeepSeek。
 
-[手机横屏体验](https://le3334515-tech.github.io/lingyu-bridge/?v=158)　手机横过来读写，转屏时可以接着写同一张牌。竖屏锁定时，页面会自动横向排版。
+[输入同行码](https://le3334515-tech.github.io/lingyu-bridge/?v=159#duo)　手机和电脑都能发码，不用同一个 Wi-Fi。双方打开双人灵语，一人把 10 位同行码给另一人，对方输码点「加入」。也可以扫码或粘贴链接。
 
-第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=158#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=158#guide/together)邀请对方。
+[手机横屏体验](https://le3334515-tech.github.io/lingyu-bridge/?v=159)　手机横过来读写，转屏时可以接着写同一张牌。竖屏锁定时，页面会自动横向排版。
+
+第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=159#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=159#guide/together)邀请对方。
 
 点右上角头像，选「修改昵称」，保存自己的名字。旧版本机称呼会保留。重新保存后，联机同伴就能看到你的昵称。
 
