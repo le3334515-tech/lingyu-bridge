@@ -6,11 +6,11 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
-[输入同行码](https://le3334515-tech.github.io/lingyu-bridge/?v=157#duo)　可以手输 10 位同行码、粘贴邀请链接，或点「小键盘」逐位输入。网络中断后，保留页面再点「加入」。
+[输入同行码](https://le3334515-tech.github.io/lingyu-bridge/?v=158#duo)　手机和电脑都能发码，不用同一个 Wi-Fi。双方打开双人灵语，一人把 10 位同行码给另一人，对方输码点「加入」。也可以扫码或粘贴链接。
 
-[手机横屏体验](https://le3334515-tech.github.io/lingyu-bridge/?v=157)　手机横过来读写，转屏时可以接着写同一张牌。竖屏锁定时，页面会自动横向排版。
+[手机横屏体验](https://le3334515-tech.github.io/lingyu-bridge/?v=158)　手机横过来读写，转屏时可以接着写同一张牌。竖屏锁定时，页面会自动横向排版。
 
-第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=157#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=157#guide/together)邀请对方。
+第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=158#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=158#guide/together)邀请对方。
 
 点右上角头像，选「修改昵称」，保存自己的名字。旧版本机称呼会保留。重新保存后，联机同伴就能看到你的昵称。
 
@@ -28,6 +28,8 @@
 - 「桥边抽题」和「围炉」同步进入，双方确认后揭晓。
 - 「归舟」「赠玉」「重逢」由一人发出，另一人回应。
 - 在「西窗传笺」互寄信笺，在「同游拾景」上传图文。每日同题揭晓后，两人都同意即可收藏为桥灯。
+
+加入方连不上共读服务时，会尝试用 WebRTC 通过邀请方连接同一房间。发起方连不上时会尝试生成以 1 开头的直连码，也可手动点「直连邀请」。直连需要两边保持页面打开，独立直连房间只在发起方页面的内存里保存。PeerJS 用于协商连接。
 
 **分享前请留意**　公网房间将主动保存的昵称、提交的文字、活动记录和压缩图片存入 Cloudflare D1。请勿发送私密资料。未发送的草稿、观心与自卷留在本机。仅可在原标签页恢复房间。连续 30 分钟无活动后房间不可再读取，过期数据在后续访问时分批清理。
 
