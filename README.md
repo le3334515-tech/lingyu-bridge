@@ -2,11 +2,13 @@
 
 先读懂自己，再读懂彼此。
 
-[进入园子](https://le3334515-tech.github.io/lingyu-bridge/) · [桃花共读](https://le3334515-tech.github.io/lingyu-bridge/#scroll) · [四张画牌](https://le3334515-tech.github.io/lingyu-bridge/#story/cards)
+[进入园子](https://le3334515-tech.github.io/lingyu-bridge/) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [跟着做一遍](https://le3334515-tech.github.io/lingyu-bridge/#practice) · [桃花共读](https://le3334515-tech.github.io/lingyu-bridge/#scroll) · [四张画牌](https://le3334515-tech.github.io/lingyu-bridge/#story/cards)
 
 ![灵语桥画卷](./cover.jpg)
 
 原定周五的晚饭改到了周日。一句「都行」里，可能藏着不同的期待。
+
+第一次来，点「新手指南」里的「跟着做一遍」。跟着画牌练习选句、交换视角和结灯。一个人也能走完全程。指南收录了 11 篇说明，可以搜「语音」「撤回」或「两台手机」，也可以随时回到刚才的页面。
 
 - **一个人用**　点「观心」，写一句发生的事和当时的感受。想说出口的话还可以继续改。
 - **两个人用**　点「入画共读」，等女子拾起石子，轻点水面。打开「落子」，挑出愿意给对方看的话，再按提示交接手机。
