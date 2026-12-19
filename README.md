@@ -4,7 +4,11 @@
 
 [进入园子](https://le3334515-tech.github.io/lingyu-bridge/) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [跟着做一遍](https://le3334515-tech.github.io/lingyu-bridge/#practice) · [桃花共读](https://le3334515-tech.github.io/lingyu-bridge/#scroll) · [四张画牌](https://le3334515-tech.github.io/lingyu-bridge/#story/cards)
 
-进入[四张画牌](https://le3334515-tech.github.io/lingyu-bridge/?v=1.2.2#scroll/cards)，点哪张就看哪一幕。落子投石，听潮侧耳，寻根捧信，结灯相会。画面保持桥景全景，单幕结束后打开对应画牌。点右上角「连看四幕」可按顺序看完这四段，底部可以直接选幕。
+[打开四张画牌](https://le3334515-tech.github.io/lingyu-bridge/?v=1.2.3#scroll/cards)
+
+点一张牌，只播放对应的桥景动画。动作结束时，牌面与正文一起出现。点击牌面左上角可重播，草稿仍在。「连看四幕」保留字幕和底部选幕按钮。
+
+「落子」加快走近和蹲下的节奏，石子飞行与入水保持原速。「寻根」里，女主慢慢展开信笺。花瓣从笺边飘向水面，涟漪散开，浅水中的桃树根在波光中显现。
 
 ![灵语桥画卷](./cover.jpg)
 
