@@ -4,6 +4,8 @@
 
 [进入园子](https://le3334515-tech.github.io/lingyu-bridge/) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [跟着做一遍](https://le3334515-tech.github.io/lingyu-bridge/#practice) · [桃花共读](https://le3334515-tech.github.io/lingyu-bridge/#scroll) · [四张画牌](https://le3334515-tech.github.io/lingyu-bridge/#story/cards)
 
+点开[桃花共读的四张牌](https://le3334515-tech.github.io/lingyu-bridge/#story/cards)，选择「听潮」。她在岸边坐稳，抬起手拢在耳边，听着桃花随水波起伏，再缓缓放下手。开启声音可以听见浪声。每张牌在这次共读中首次打开时播放，轻点画面或按 Esc 即可跳过。再次打开会直接回到牌面。
+
 ![灵语桥画卷](./cover.jpg)
 
 原定周五的晚饭改到了周日。一句「都行」里，可能藏着不同的期待。
