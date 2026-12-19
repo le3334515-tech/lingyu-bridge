@@ -6,7 +6,9 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
-第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=155#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=155#guide/together)邀请对方。
+[手机横屏体验](https://le3334515-tech.github.io/lingyu-bridge/?v=156)　手机横过来读写，转屏时可以接着写同一张牌。竖屏锁定时，页面会自动横向排版。
+
+第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=156#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=156#guide/together)邀请对方。
 
 点右上角头像，选「修改昵称」，保存自己的名字。旧版本机称呼会保留。重新保存后，联机同伴就能看到你的昵称。
 
