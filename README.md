@@ -6,13 +6,13 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
-[自卷 · AI 深读](https://le3334515-tech.github.io/lingyu-bridge/?v=1510a#profile)　先在「观心」保存手记，或在「结灯」点「存入我的自卷」。选视角和记录，核对原话后点「开始分析」。超时后保留选择，点「同意再次发送并重试」。默认在本机整理，只有本次勾选的原话和视角会在确认后发送至阿里云百炼 DeepSeek。
+[自卷 · AI 深读](https://le3334515-tech.github.io/lingyu-bridge/?v=1511#profile)　先在「观心」保存手记，或在「结灯」点「存入我的自卷」。选视角和记录，核对原话后点「开始分析」。超时后保留选择，点「同意再次发送并重试」。默认在本机整理，只有本次勾选的原话和视角会在确认后发送至阿里云百炼 DeepSeek。
 
-[输入同行码](https://le3334515-tech.github.io/lingyu-bridge/?v=1510#duo)　手机和电脑都能发码，不用同一个 Wi-Fi。双方打开双人灵语，一人把 10 位同行码给另一人，对方输码点「加入」。也可以扫码或粘贴链接。
+[输入同行码](https://le3334515-tech.github.io/lingyu-bridge/?v=1511#duo)　手机和电脑都能发码，不用同一个 Wi-Fi。双方打开双人灵语，一人把 10 位同行码给另一人，对方输码点「加入」。也可以扫码或粘贴链接。
 
-[手机横屏体验](https://le3334515-tech.github.io/lingyu-bridge/?v=1510)　手机横过来读写，转屏时可以接着写同一张牌。竖屏锁定时，页面会自动横向排版。
+[手机横屏体验](https://le3334515-tech.github.io/lingyu-bridge/?v=1511)　手机横过来读写，转屏时可以接着写同一张牌。竖屏锁定时，页面会自动横向排版。
 
-第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=1510#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=1510#guide/together)邀请对方。
+第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=1511#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=1511#guide/together)邀请对方。
 
 点右上角头像，选「修改昵称」，保存自己的名字。旧版本机称呼会保留。重新保存后，联机同伴就能看到你的昵称。
 
@@ -31,7 +31,9 @@
 - 「归舟」「赠玉」「重逢」由一人发出，另一人回应。
 - 在「西窗传笺」互寄信笺，在「同游拾景」上传图文。每日同题揭晓后，两人都同意即可收藏为桥灯。
 
-加入方连不上共读服务时，会尝试用 WebRTC 通过邀请方连接同一房间。发起方连不上时会尝试生成以 1 开头的直连码，也可手动点「直连邀请」。直连需要两边保持页面打开，独立直连房间只在发起方页面的内存里保存。PeerJS 用于协商连接。
+优先使用云房间。加入方访问不到共读服务时，自动尝试通过邀请方加入。发起方访问不到时，会生成以 1 开头的备用码，也可手动点「备用邀请」。两人都请保持页面打开，备用房间仅保存在发起方页面内存中。
+
+备用通道支持 WebRTC 和 HTTPS。PeerJS 用于协商直连，[ppng.io](https://github.com/nwtgck/piping-server#public-servers) 用于转发经浏览器加密的消息，中继服务可以看到网络地址、传输时间和大小。同行码只交给同伴。若两条线路都不可达，无法完成联机。
 
 **分享前请留意**　公网房间将主动保存的昵称、提交的文字、活动记录和压缩图片存入 Cloudflare D1。请勿发送私密资料。草稿、观心与自卷不进共读房间。AI 深读需单独确认选文。仅可在原标签页恢复房间。连续 30 分钟无活动后房间不可再读取，过期数据在后续访问时分批清理。
 
