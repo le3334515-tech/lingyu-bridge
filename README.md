@@ -6,6 +6,8 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
+[打开灵语桥](https://le3334515-tech.github.io/lingyu-bridge/?v=1513)　点右上角头像，选「切换角色」。列表会标出「使用中」的角色，点另一个头像就能切换。改名时只编辑当前角色。
+
 [自卷 · 本机对照](https://le3334515-tech.github.io/lingyu-bridge/?v=1512#profile)　心理学看感受和需要，社会学看互动和分工。MBTI 四组偏好和荣格八维都可以逐项展开，点「这次像我」试一句表达。无需先存手记。选择只供本次参考。
 
 [自卷 · AI 深读](https://le3334515-tech.github.io/lingyu-bridge/?v=1512#profile)　先在「观心」保存手记，或在「结灯」点「存入我的自卷」。选视角和记录，核对原话后点「开始分析」。超时后保留选择，点「同意再次发送并重试」。默认在本机整理，只有本次勾选的原话和视角会在确认后发送至阿里云百炼 DeepSeek。
