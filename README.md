@@ -1,5 +1,7 @@
 # 灵语桥
 
+[逐步更新记录](https://github.com/le3334515-tech/lingyu-bridge-bayhack/blob/main/CHANGELOG.md)
+
 一座两个人之间不用猜的桥
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
