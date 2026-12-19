@@ -6,6 +6,10 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
+[双人结灯](https://le3334515-tech.github.io/lingyu-bridge/?v=1514#duo)　两人都留好话，灯芯亮起，灯纸透出暖光，水面映出倒影。重新打开本轮留言时，灯会保持亮着。
+
+[自卷](https://le3334515-tech.github.io/lingyu-bridge/?v=1514#profile)　选「从几页手记看自己」，选视角和两至四篇手记。核对原话，勾选单次授权后发送。可把结果放入待确认画像，点「修改或确认」再记入自卷。只有一条记录时，使用上方的「AI 深读」。
+
 [打开灵语桥](https://le3334515-tech.github.io/lingyu-bridge/?v=1513)　点右上角头像，选「切换角色」。列表会标出「使用中」的角色，点另一个头像就能切换。改名时只编辑当前角色。
 
 [自卷 · 本机对照](https://le3334515-tech.github.io/lingyu-bridge/?v=1512#profile)　心理学看感受和需要，社会学看互动和分工。MBTI 四组偏好和荣格八维都可以逐项展开，点「这次像我」试一句表达。无需先存手记。选择只供本次参考。
