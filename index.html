@@ -19,8 +19,30 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="灵语桥">
-  <script type="module" crossorigin src="./assets/index-BpF4TVUO.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/style-B3A9WmYA.css">
+  <script>
+(() => {
+ const route=location.hash.split('/')[0]
+ const matches=query=>matchMedia(query).matches
+ let art
+ if(!route||route==='#home'){
+  if(matches('(orientation:landscape) and (max-height:510px)')) art=matches('(max-width:1024px)')?'garden-sm':'garden'
+  else if(matches('(orientation:portrait) and (max-width:560px)')) art='phone-sm'
+  else art=matches('(max-width:740px),(max-aspect-ratio:4/5)')?'phone':'garden'
+ }else if(route==='#scroll'||route==='#story'){
+  let quiet=matches('(prefers-reduced-motion:reduce)')
+  try{quiet=quiet||localStorage.getItem('lingyu.motion')==='quiet'}catch{}
+  const cards=location.hash.endsWith('/cards')||(quiet&&!location.hash.endsWith('/film'))
+  art=(cards?'emblems':'lake')+(matches('(max-width:1024px)')?'-sm':'')
+ }else return
+ const link=document.createElement('link')
+ link.rel='preload'
+ link.as='image'
+ link.href='./art/'+art+'.webp'
+ document.head.append(link)
+})()
+</script>
+  <script type="module" fetchpriority="high" crossorigin src="./assets/index-y7E0uwZG.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-zNhik4uM.css">
 </head>
 <body style="margin:0;background:#fbf4e7">
 <div id="root"></div><noscript>请用开启 JavaScript 的浏览器打开灵语桥。</noscript>
