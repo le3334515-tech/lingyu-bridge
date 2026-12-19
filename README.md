@@ -6,6 +6,10 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
+[手机语音](https://le3334515-tech.github.io/lingyu-bridge/?v=1515#solo)　打开观心，点「语音」。听写中断时，点「键盘听写」，再点输入法的麦克风。已经听到一部分时，点「继续听写」在校对框补完，确认后再放入原文。
+
+同一页面再次点「语音」会优先打开键盘。可以点「重试浏览器听写」恢复使用。支持下载中文听写包的设备还可选择「下载中文听写包」，完成后点「用本机听写」。
+
 [双人结灯](https://le3334515-tech.github.io/lingyu-bridge/?v=1514#duo)　两人都留好话，灯芯亮起，灯纸透出暖光，水面映出倒影。重新打开本轮留言时，灯会保持亮着。
 
 [自卷](https://le3334515-tech.github.io/lingyu-bridge/?v=1514#profile)　选「从几页手记看自己」，选视角和两至四篇手记。核对原话，勾选单次授权后发送。可把结果放入待确认画像，点「修改或确认」再记入自卷。只有一条记录时，使用上方的「AI 深读」。
