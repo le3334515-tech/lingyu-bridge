@@ -20,9 +20,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="灵语桥">
   <script type="module" fetchpriority="high" crossorigin src="./assets/index-D4FViJxO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-BCSyvZj9.css">
   <script>
 (() => {
-const preloadArt=()=>{
  const route=location.hash.split('/')[0]
  const matches=query=>matchMedia(query).matches
  let art
@@ -39,16 +39,11 @@ const preloadArt=()=>{
  const link=document.createElement('link')
  link.rel='preload'
  link.as='image'
- link.fetchPriority='high'
+ link.fetchPriority='auto'
  link.href='./art/'+art+'.webp'
  document.head.append(link)
-}
-const entry=document.querySelector('script[type="module"][src]')
-if(entry)entry.addEventListener('load',preloadArt,{once:true})
-else preloadArt()
 })()
 </script>
-  <link rel="stylesheet" crossorigin href="./assets/style-DgDYvgyv.css">
 </head>
 <body style="margin:0;background:#fbf4e7">
 <div id="root"></div><noscript>请用开启 JavaScript 的浏览器打开灵语桥。</noscript>
