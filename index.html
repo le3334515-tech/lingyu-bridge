@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fbf4e7">
-<title>灵语桥 · 先读懂自己，再读懂彼此</title>
-<meta name="description" content="把说不出口的小事写下来，再选一句想让对方听见的话。轻点水面，走进灵语桥的桃花共读。">
+<title>灵语桥 · 不用猜，一起翻张牌。</title>
+<meta name="description" content="不用猜，一起翻张牌。各选一句，一起翻开，只看彼此愿意分享的原话。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="灵语桥 · 先读懂自己，再读懂彼此">
-<meta property="og:description" content="把说不出口的小事写下来，再选一句想让对方听见的话。轻点水面，走进灵语桥的桃花共读。">
+<meta property="og:title" content="灵语桥 · 不用猜，一起翻张牌。">
+<meta property="og:description" content="不用猜，一起翻张牌。各选一句，一起翻开，只看彼此愿意分享的原话。">
 <meta property="og:image" content="https://le3334515-tech.github.io/lingyu-bridge/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
@@ -19,17 +19,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="灵语桥">
-  <script type="module" fetchpriority="high" crossorigin src="./assets/index-CCHuyJ4u.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/style-BNn2433s.css">
+  <script type="module" fetchpriority="high" crossorigin src="./assets/index-C4uV_YvU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-BlRCfd5d.css">
   <script>
 (() => {
  const route=location.hash.split('/')[0]
  const matches=query=>matchMedia(query).matches
  let art
  if(!route||route==='#home'){
-  if(matches('(orientation:landscape) and (max-height:510px)')) art=matches('(max-width:1024px)')?'garden-sm':'garden'
-  else if(matches('(orientation:portrait) and (max-width:560px)')) art='phone-sm'
-  else art=matches('(max-width:740px),(max-aspect-ratio:4/5)')?'phone':'garden'
+  art=matches('(max-aspect-ratio:12/11)')?'duo-phone':matches('(max-width:1024px)')?'duo-sm':'duo'
  }else if(route==='#scroll'||route==='#story'){
   let quiet=matches('(prefers-reduced-motion:reduce)')
   try{quiet=quiet||localStorage.getItem('lingyu.motion')==='quiet'}catch{}

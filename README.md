@@ -1,22 +1,17 @@
 # 灵语桥
 
-先读懂自己，再读懂彼此。
+**不用猜，一起翻张牌。**
 
-[进入园子](https://le3334515-tech.github.io/lingyu-bridge/) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [跟着做一遍](https://le3334515-tech.github.io/lingyu-bridge/#practice) · [桃花共读](https://le3334515-tech.github.io/lingyu-bridge/#scroll) · [四张画牌](https://le3334515-tech.github.io/lingyu-bridge/#story/cards)
+[开始体验](https://le3334515-tech.github.io/lingyu-bridge/) · [周五改约](https://le3334515-tech.github.io/lingyu-bridge/#flip/friday) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [开发记录](https://github.com/le3334515-tech/lingyu-bridge-bayhack/blob/main/HISTORY.md)
 
-![灵语桥画卷](./cover.jpg)
+![两人在桥下相望](./art/duo.webp)
 
-原定周五的晚饭改到了周日。一句「都行」里，可能藏着不同的期待。
+1. 点开桥下的牌，读一读「难得一起空出半天，你想怎么过？」
+2. 选「小店喝茶」，看看这句话像不像你。点空白处可以收回重选。
+3. 点「一起翻开」。同样选了喝茶，一个人想聊聊最近的事，另一个人只想安静地坐在一起。
 
-第一次来，点「新手指南」里的「跟着做一遍」。跟着画牌练习选句、交换视角和结灯。一个人也能走完全程。指南收录了 11 篇说明，可以搜「语音」「撤回」或「两台手机」，也可以随时回到刚才的页面。
+体验示例中的云舟使用预设回答。进入右上角「园」印章，点「桃花共读」可以开始自己的牌局。两人轮流用一部手机，各写各的，再决定哪句话愿意分享。两个人都确认同一张牌后，才能读到对方的原话。「寻根」可以私藏或跳过。
 
-- **一个人用**　点「观心」，写一句发生的事和当时的感受。想说出口的话还可以继续改。
-- **两个人用**　点「入画共读」，角色会自动拾石投向水面，也可自己点选落点。打开「落子」，挑出愿意给对方看的话，再按提示交接手机。
-- **回来看**　「桥灯」里有一盏旧灯。两个人分别放下桥灯和茶盏，一起留下灯下小桌。
+这个公开网页免登录，示例和同机牌局分开保存在当前浏览器。共用设备可以切换角色，适合用虚构情境试用。两台设备要同步，需要运行[完整版本](https://github.com/le3334515-tech/lingyu-bridge-bayhack)并用两个账号结伴。
 
-公开体验免登录。手机或电脑都可以打开，横屏可并排看四张画牌。「入画共读」在当前页面完成，退出后清空输入。园子内其他手记、信笺等演示记录会保存在此浏览器，共用设备建议只使用虚构示例。两台设备单独打开此页不会互相同步。
-
-[完整源码与版本记录](https://github.com/le3334515-tech/lingyu-bridge-bayhack) · [一起玩](https://le3334515-tech.github.io/lingyu-bridge/#visits/game)
-
-本仓库存放公开体验的网页与运行素材。字体与组件声明见 [credits.txt](./credits.txt) 和 [字体许可](./art/font-OFL.txt)。
-
+[旧园子](https://le3334515-tech.github.io/lingyu-bridge/#classic) · [一起玩](https://le3334515-tech.github.io/lingyu-bridge/#visits/game) · [组件声明](./credits.txt) · [字体许可](./art/font-OFL.txt)
