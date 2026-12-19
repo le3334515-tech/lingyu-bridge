@@ -6,6 +6,8 @@
 
 [首页](https://le3334515-tech.github.io/lingyu-bridge/) · [双人灵语](https://le3334515-tech.github.io/lingyu-bridge/#duo) · [新手指南](https://le3334515-tech.github.io/lingyu-bridge/#guide) · [同机练习](https://le3334515-tech.github.io/lingyu-bridge/#practice)
 
+第一次来？先看[一顿改期的晚饭](https://le3334515-tech.github.io/lingyu-bridge/?v=155#guide/cards)，跟着写、读、找原因，最后留一句话。准备好后，按[两台手机怎么连](https://le3334515-tech.github.io/lingyu-bridge/?v=155#guide/together)邀请对方。
+
 点右上角头像，选「修改昵称」，保存自己的名字。旧版本机称呼会保留。重新保存后，联机同伴就能看到你的昵称。
 
 点右上角的[铃铛](https://le3334515-tech.github.io/lingyu-bridge/#echoes)打开**收件箱**。未读消息优先显示。信笺、回信、同题和游园邀请、对方的回应、相册更新、桥灯和约定都可从这里查看。标为已读只清除本机对应身份的提醒，不会拆信或接受邀请。临时房间失效或内容撤回后，收件箱不再保留相应内容。
